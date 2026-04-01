@@ -1,0 +1,54 @@
+---
+title: "My SaaS Product"
+description: "The fastest way to manage your team"
+badge: "🚀 Now in beta"
+accent: "ship faster"
+---
+
+import { Hero } from '@/components/sections/Hero'
+import { Features } from '@/components/sections/Features'
+import { CTA } from '@/components/sections/CTA'
+
+{/* 
+  ╔══════════════════════════════════════════════════════════════╗
+  ║  LaunchPad MDX Page                                          ║
+  ║  Edit this file to customize your landing page content.      ║
+  ║  You can use React components AND markdown together!          ║
+  ╚══════════════════════════════════════════════════════════════╝
+*/}
+
+<Hero
+  badge={frontmatter.badge}
+  headline="The fastest way to ship your product."
+  subheadline="Stop wrestling with tools. Start building what matters."
+  ctaPrimary={{ label: "Get started free", href: "#" }}
+  ctaSecondary={{ label: "See how it works", href: "#features" }}
+  accentWord="fastest"
+/>
+
+<Features
+  headline="Why 10,000 teams chose us"
+  features={[
+    { icon: "⚡", title: "Instant setup", description: "Up and running in under 5 minutes. No configuration hell." },
+    { icon: "🔌", title: "Integrates everywhere", description: "Works with Slack, Notion, Linear, and 100+ more tools." },
+    { icon: "📊", title: "Built-in analytics", description: "See what's working. Ship more of what matters." },
+  ]}
+/>
+
+---
+
+## Why we built this
+
+We were founders too. We spent too long fighting our tools instead of building our product.
+After the third time rebuilding our workflow from scratch, we decided to fix the problem for good.
+
+**The result:** A product that gets out of your way and lets you focus on what actually matters.
+
+---
+
+<CTA
+  headline="Ready to start shipping?"
+  subheadline="Join 10,000+ teams who've already made the switch."
+  ctaLabel="Start for free"
+  ctaHref="#"
+/>
